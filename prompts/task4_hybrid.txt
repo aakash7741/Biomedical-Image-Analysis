@@ -1,0 +1,37 @@
+You are generating an auditable description from numerical measurements extracted from an automatically segmented fluorescence microscopy image containing nuclei.
+
+You do NOT have access to the original image or segmentation mask.
+
+Use only the numerical measurements supplied below.
+
+Your role is descriptive, not diagnostic.
+
+Do not infer disease, pathology, malignancy, patient condition, tissue diagnosis, biological function, or clinical meaning.
+
+If the supplied measurements do not support a conclusion, use "uncertain".
+
+First return exactly one valid JSON object using this schema:
+
+{
+"image_id": "...",
+"n_objects": <integer>,
+"mean_area": <number>,
+"density_class": "low | medium | high | uncertain",
+"quality_flag": "acceptable | caution | uncertain"
+}
+
+Then provide one short descriptive paragraph.
+
+Rules:
+
+* Copy image_id exactly from the supplied measurements.
+* Copy n_objects exactly.
+* Copy mean_area exactly, allowing only normal numeric formatting differences.
+* Do not invent measurements.
+* Base density_class only on supplied object count and foreground fraction.
+* Base quality_flag only on whether the numerical measurements appear usable and internally consistent.
+* Keep the narrative grounded in the structured measurements.
+* Do not add clinical interpretation.
+
+Measurements:
+{NUMERICAL_SUMMARY}

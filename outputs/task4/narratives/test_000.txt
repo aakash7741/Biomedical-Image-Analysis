@@ -1,0 +1,3 @@
+And here is the descriptive paragraph:
+
+This image contains 8 objects with an average size of approximately 192 pixels. The objects occupy a relatively small fraction of the image (2.34%), indicating that the majority of the image is background. The measurements appear internally consistent and usable.

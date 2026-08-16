@@ -1,0 +1,13 @@
+image_id,json_valid,schema_valid,image_id_match,object_count_match,mean_area_match,categorical_values_valid,validation_passed
+test_000,True,True,True,True,True,True,True
+test_001,True,True,True,True,True,True,True
+test_002,True,True,True,True,True,True,True
+test_003,True,True,True,True,True,True,True
+test_004,True,True,True,True,False,True,False
+test_005,True,True,True,True,True,True,True
+test_006,True,True,True,True,True,True,True
+test_007,True,True,True,True,True,True,True
+test_008,True,True,True,True,False,True,False
+test_009,True,True,True,True,True,True,True
+test_010,True,True,True,True,True,True,True
+test_011,True,True,True,True,True,True,True

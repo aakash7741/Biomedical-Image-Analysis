@@ -1,0 +1,1 @@
+The image contains 19 objects with a relatively small total foreground fraction of 0.059402. The average size of these objects is approximately 205 pixels.

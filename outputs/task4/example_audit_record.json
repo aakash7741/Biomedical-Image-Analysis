@@ -1,0 +1,60 @@
+{
+  "image_id": "test_002",
+  "preprocessing_metadata": {
+    "colour_conversion": "grayscale",
+    "size": [
+      256,
+      256
+    ],
+    "dtype": "float32",
+    "range": [
+      0.0,
+      1.0
+    ],
+    "tensor_shape": [
+      1,
+      1,
+      256,
+      256
+    ],
+    "test_time_augmentation": false
+  },
+  "model_checkpoint": "models\\unet_dice_best.pt",
+  "probability_threshold": 0.5,
+  "predicted_mask_path": "outputs\\task4\\predicted_masks\\test_002_mask.png",
+  "segmentation_dice": 0.9909988641738892,
+  "segmentation_iou": 0.9821583032608032,
+  "numerical_feature_summary": {
+    "image_id": "test_002",
+    "n_objects": 25,
+    "foreground_fraction": 0.087615966796875,
+    "mean_area": 229.68,
+    "median_area": 241.0,
+    "area_standard_deviation": 126.29955502692796,
+    "mean_eccentricity": 0.6844983626209072,
+    "mean_solidity": 0.94320441435724,
+    "mean_extent": 0.7403565772366302,
+    "mean_object_intensity": 0.2454985386133193,
+    "mean_major_minor_axis_ratio": 1.5122619968842193
+  },
+  "structured_llm_json": {
+    "image_id": "test_002",
+    "n_objects": 25,
+    "mean_area": 229.68,
+    "density_class": "low",
+    "quality_flag": "acceptable"
+  },
+  "llm_validation_result": {
+    "json_valid": true,
+    "schema_valid": true,
+    "image_id_match": true,
+    "object_count_match": true,
+    "mean_area_match": true,
+    "categorical_values_valid": true,
+    "validation_passed": true,
+    "errors": []
+  },
+  "narrative": "The image contains 25 objects, with a mean area of approximately 230 pixels. The objects appear to be spread out, contributing to a classification of low density. The provided measurements appear consistent and usable, allowing for an assessment of acceptability.",
+  "prompt_file": "prompts\\task4_hybrid.txt",
+  "llm_model_name": "llama3.1:8b"
+}

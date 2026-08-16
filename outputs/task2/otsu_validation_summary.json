@@ -1,0 +1,25 @@
+{
+  "cleanup": {
+    "minimum_object_size_pixels": 16,
+    "maximum_hole_size_pixels": 16,
+    "connectivity": 2,
+    "selection_split": "train",
+    "selection_mean_training_dice": 0.979785204147614,
+    "selection_note": "16/16 was the most conservative tied optimum among 16/24/32 pixel candidates"
+  },
+  "validation": {
+    "n_images": 20,
+    "raw": {
+      "mean_dice": 0.9730635189157711,
+      "median_dice": 0.9756596783764969,
+      "mean_iou": 0.9478127696514962,
+      "median_iou": 0.952476150459802
+    },
+    "cleaned": {
+      "mean_dice": 0.9781888834131104,
+      "median_dice": 0.9775823911130122,
+      "mean_iou": 0.9573218548305693,
+      "median_iou": 0.9561479215516079
+    }
+  }
+}

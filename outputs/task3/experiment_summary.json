@@ -1,0 +1,91 @@
+{
+  "device": "cpu",
+  "settings": {
+    "epochs": 30,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "seed": 42,
+    "threshold": 0.5
+  },
+  "models": [
+    {
+      "loss_name": "bce",
+      "best_epoch": 30,
+      "best_validation_dice": 0.9910039752721786,
+      "mean_validation_dice": 0.9910039752721786,
+      "median_validation_dice": 0.9910028576850891,
+      "mean_validation_iou": 0.9821754097938538,
+      "median_validation_iou": 0.9821661710739136,
+      "parameter_count": 481745,
+      "checkpoint": "models\\unet_bce_best.pt"
+    },
+    {
+      "loss_name": "dice",
+      "best_epoch": 29,
+      "best_validation_dice": 0.992253640294075,
+      "mean_validation_dice": 0.992253640294075,
+      "median_validation_dice": 0.9924552142620087,
+      "mean_validation_iou": 0.9846359223127366,
+      "median_validation_iou": 0.9850234687328339,
+      "parameter_count": 481745,
+      "checkpoint": "models\\unet_dice_best.pt"
+    },
+    {
+      "loss_name": "bce_dice",
+      "best_epoch": 27,
+      "best_validation_dice": 0.9914654731750489,
+      "mean_validation_dice": 0.9914654731750489,
+      "median_validation_dice": 0.9917189180850983,
+      "mean_validation_iou": 0.9830927014350891,
+      "median_validation_iou": 0.9835738241672516,
+      "parameter_count": 481745,
+      "checkpoint": "models\\unet_bce_dice_best.pt"
+    }
+  ],
+  "best_loss": "dice",
+  "selected_examples": {
+    "unet_favourable": "val_018",
+    "otsu_favourable": null,
+    "smallest_unet_advantage": "val_011",
+    "median_unet": "val_001",
+    "otsu_outperformed_unet_on_any_image": false
+  },
+  "otsu_comparison": [
+    {
+      "method": "raw_otsu",
+      "mean_dice": 0.9730635189157711,
+      "median_dice": 0.9756596783764968,
+      "mean_iou": 0.9478127696514964,
+      "median_iou": 0.952476150459802
+    },
+    {
+      "method": "cleaned_otsu",
+      "mean_dice": 0.9781888834131104,
+      "median_dice": 0.9775823911130122,
+      "mean_iou": 0.9573218548305691,
+      "median_iou": 0.9561479215516078
+    },
+    {
+      "method": "unet_bce",
+      "mean_dice": 0.9910039752721786,
+      "median_dice": 0.9910028576850891,
+      "mean_iou": 0.9821754097938538,
+      "median_iou": 0.9821661710739136
+    },
+    {
+      "method": "unet_dice",
+      "mean_dice": 0.992253640294075,
+      "median_dice": 0.9924552142620087,
+      "mean_iou": 0.9846359223127366,
+      "median_iou": 0.9850234687328339
+    },
+    {
+      "method": "unet_bce_dice",
+      "mean_dice": 0.9914654731750489,
+      "median_dice": 0.9917189180850983,
+      "mean_iou": 0.9830927014350891,
+      "median_iou": 0.9835738241672516
+    }
+  ]
+}

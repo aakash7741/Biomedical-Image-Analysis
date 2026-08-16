@@ -1,0 +1,1 @@
+There are 15 objects in the image, with a mean area of approximately 435 pixels. The density of objects in the image is classified as low, given the relatively small number of objects and the correspondingly small foreground fraction. The measurements appear to be internally consistent and usable, so the quality flag is set to "acceptable".

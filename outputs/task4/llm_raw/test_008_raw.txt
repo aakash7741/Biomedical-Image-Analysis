@@ -1,0 +1,13 @@
+Here is the JSON object:
+
+```
+{
+  "image_id": "test_008",
+  "n_objects": 22,
+  "mean_area": 251.59,
+  "density_class": "low",
+  "quality_flag": "acceptable"
+}
+```
+
+The image contains 22 objects, with an average area of approximately 252 pixels. The objects occupy a relatively small fraction of the image, suggesting a low density. The numerical measurements appear internally consistent and usable, indicating an acceptable quality of the data.

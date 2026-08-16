@@ -1,0 +1,8 @@
+There are 26 distinct objects in the image, with a relatively low foreground fraction. Object size variability is moderate, with a range between the mean and median area, but with a significant area standard deviation.
+
+{
+"n_objects": 26,
+"density_class": "low",
+"shape_regularity": "mixed",
+"quality_flag": "acceptable"
+}

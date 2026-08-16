@@ -1,0 +1,8 @@
+{
+  "image_id": "train_051",
+  "nucleus_count": 30,
+  "foreground_fraction": 0.07861328125,
+  "median_nucleus_count": 30.0,
+  "median_foreground_fraction": 0.0792694091796875,
+  "selection_score": 0.0034367007672634273
+}

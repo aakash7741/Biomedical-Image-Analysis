@@ -1,0 +1,13 @@
+Here is the JSON object:
+
+```
+{
+  "image_id": "test_000_lowcontrast",
+  "n_objects": 1,
+  "mean_area": 65535,
+  "density_class": "low",
+  "quality_flag": "acceptable"
+}
+```
+
+The image contains a single, large, compact object that fills nearly the entire frame, with minimal variation in area and a high degree of solidity and circularity.

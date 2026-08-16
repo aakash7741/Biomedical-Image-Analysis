@@ -1,0 +1,21 @@
+image_id,TP,FP,FN,TN,dominant_error_type
+val_000,636,5,3,64892,false-positive foreground
+val_001,4421,48,18,61049,false-positive foreground
+val_002,2776,14,18,62728,missed foreground
+val_003,6727,84,33,58692,false-positive foreground
+val_004,12914,160,158,52304,boundary disagreement
+val_005,6778,90,97,58571,boundary disagreement
+val_006,1741,13,8,63774,false-positive foreground
+val_007,5087,58,22,60369,false-positive foreground
+val_008,5248,41,12,60235,false-positive foreground
+val_009,3070,33,10,62423,false-positive foreground
+val_010,9370,67,96,56003,missed foreground
+val_011,4241,31,49,61215,missed foreground
+val_012,1260,8,8,64260,boundary disagreement
+val_013,4434,39,17,61046,false-positive foreground
+val_014,4199,50,15,61272,false-positive foreground
+val_015,5078,72,11,60375,false-positive foreground
+val_016,9836,154,41,55505,false-positive foreground
+val_017,6101,52,56,59327,boundary disagreement
+val_018,1209,12,0,64315,false-positive foreground
+val_019,3341,19,18,62158,boundary disagreement

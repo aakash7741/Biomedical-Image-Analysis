@@ -1,0 +1,21 @@
+{
+  "task1_image_id": "train_051",
+  "direct_vlm_status": "unavailable_runtime_error",
+  "task2_measured_object_count": 26,
+  "foreground_fraction": 0.079559326171875,
+  "numerical_shape_features": {
+    "mean_eccentricity": 0.6606743411100268,
+    "mean_solidity": 0.9431085193832597,
+    "mean_extent": 0.7564923844854808,
+    "mean_major_minor_axis_ratio": 1.4507745041202516
+  },
+  "numbers_first_narrative": "There are 26 distinct objects in the image, with a relatively low foreground fraction. Object size variability is moderate, with a range between the mean and median area, but with a significant area standard deviation.",
+  "numbers_first_json": {
+    "n_objects": 26,
+    "density_class": "low",
+    "shape_regularity": "mixed",
+    "quality_flag": "acceptable"
+  },
+  "all_claims_can_be_traced_to_numerical_inputs": true,
+  "traceability_basis": "Schema categories and exact object count validated against the supplied numerical summary"
+}

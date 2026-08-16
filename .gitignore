@@ -1,0 +1,23 @@
+# Virtual environments
+work/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Internal report-writing evidence
+outputs/report/report_evidence.md

@@ -1,0 +1,7 @@
+{
+  "image_id": "test_004_lowcontrast",
+  "n_objects": 1,
+  "mean_area": 65535.0,
+  "density_class": "high",
+  "quality_flag": "acceptable"
+}

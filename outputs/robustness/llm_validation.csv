@@ -1,0 +1,5 @@
+corrupted_id,json_valid,schema_valid,image_id_match,object_count_match,mean_area_match,categorical_values_valid,validation_passed
+test_000_blur,True,True,True,True,True,True,True
+test_000_lowcontrast,True,True,True,True,True,True,True
+test_004_blur,True,True,True,True,True,True,True
+test_004_lowcontrast,True,True,True,True,True,True,True

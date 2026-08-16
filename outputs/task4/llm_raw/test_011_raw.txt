@@ -1,0 +1,13 @@
+Here is the JSON object:
+
+```json
+{
+  "image_id": "test_011",
+  "n_objects": 18,
+  "mean_area": 206.111111,
+  "density_class": "low",
+  "quality_flag": "acceptable"
+}
+```
+
+The image contains 18 objects with a mean area of approximately 206 pixels. The foreground fraction is relatively low at 5.66%. The measurements appear internally consistent and usable, suggesting that the image is of acceptable quality.

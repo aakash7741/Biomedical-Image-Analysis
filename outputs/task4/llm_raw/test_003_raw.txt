@@ -1,0 +1,13 @@
+Here is the JSON object:
+
+```
+{
+  "image_id": "test_003",
+  "n_objects": 19,
+  "mean_area": 204.894737,
+  "density_class": "low",
+  "quality_flag": "acceptable"
+}
+```
+
+The image contains 19 objects with a relatively small total foreground fraction of 0.059402. The average size of these objects is approximately 205 pixels.

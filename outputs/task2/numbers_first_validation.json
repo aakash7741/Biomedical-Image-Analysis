@@ -1,0 +1,6 @@
+{
+  "valid": true,
+  "errors": [],
+  "measured_object_count": 26,
+  "narrative": "There are 26 distinct objects in the image, with a relatively low foreground fraction. Object size variability is moderate, with a range between the mean and median area, but with a significant area standard deviation."
+}

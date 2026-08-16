@@ -1,0 +1,12 @@
+Here is the JSON object:
+```
+{
+"image_id": "test_006",
+"n_objects": 8,
+"mean_area": 198.875,
+"density_class": "low",
+"quality_flag": "acceptable"
+}
+```
+
+This image contains 8 small, relatively rounded objects, each occupying a very small fraction of the total area. Their mean size is approximately 199 pixels. The numerical measurements appear consistent and usable.

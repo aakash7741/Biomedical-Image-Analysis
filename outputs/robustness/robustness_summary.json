@@ -1,0 +1,13 @@
+{
+  "number_of_corrupted_images": 4,
+  "number_successfully_paired": 4,
+  "mean_clean_dice": 0.9934674799442291,
+  "mean_corrupted_dice": 0.5137719195336103,
+  "mean_dice_change": -0.4796955604106188,
+  "worst_dice_degradation": -0.9506718590855598,
+  "image_with_worst_degradation": "test_000_lowcontrast",
+  "number_density_class_changed": 2,
+  "number_quality_flag_changed": 0,
+  "number_llm_validation_failures": 0,
+  "earliest_stage_generally_detectable": "image statistics"
+}

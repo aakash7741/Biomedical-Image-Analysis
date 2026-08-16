@@ -1,0 +1,1 @@
+The image contains 22 objects, with an average area of approximately 252 pixels. The objects occupy a relatively small fraction of the image, suggesting a low density. The numerical measurements appear internally consistent and usable, indicating an acceptable quality of the data.

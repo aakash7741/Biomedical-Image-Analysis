@@ -1,0 +1,13 @@
+{
+  "image_id": "train_051",
+  "number_of_objects": 26,
+  "foreground_fraction": 0.079559326171875,
+  "mean_object_area_pixels": 200.53846153846155,
+  "median_object_area_pixels": 198.5,
+  "object_area_standard_deviation_pixels": 99.49342103075142,
+  "mean_eccentricity": 0.6606743411100268,
+  "mean_solidity": 0.9431085193832597,
+  "mean_extent": 0.7564923844854808,
+  "mean_object_intensity": 0.2525883517586268,
+  "mean_major_minor_axis_ratio": 1.4507745041202516
+}

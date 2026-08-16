@@ -1,0 +1,10 @@
+Number of objects: 26
+Foreground fraction: 0.079559
+Mean object area: 200.538462 pixels
+Median object area: 198.500000 pixels
+Area standard deviation: 99.493421 pixels
+Mean eccentricity: 0.660674
+Mean solidity: 0.943109
+Mean extent: 0.756492
+Mean object intensity: 0.252588
+Mean major/minor axis ratio: 1.450775

@@ -1,0 +1,1 @@
+The fluorescence microscopy image contains a small number of objects, with a relatively small average size and a low proportion of the image occupied by foreground pixels.

@@ -1,0 +1,113 @@
+{
+  "stage_detection_rule": "first stage with non-zero quantitative change; narrative meaning uses category, object-count, or >1% mean-area change",
+  "pairs": [
+    {
+      "image_id": "test_000_blur",
+      "clean_counterpart": "test_000",
+      "earliest_detectable_stage": "image statistics",
+      "important_image_level_changes": {
+        "mean_absolute_pixel_difference": 0.013032621870237904,
+        "rmse": 0.02312198079368514,
+        "ssim": 0.8194604770201445,
+        "mean_intensity_change": -0.0014707688242197037,
+        "intensity_standard_deviation_change": -0.01583894155919552
+      },
+      "segmentation_dice_change": -0.14954346418380737,
+      "important_feature_changes": {
+        "n_objects_change": -1.0,
+        "foreground_fraction_change": 0.007080078125,
+        "mean_area_change": 93.69642857142856
+      },
+      "json_changes": {
+        "structured_json_changed": true,
+        "density_class_changed": false,
+        "quality_flag_changed": false
+      },
+      "narrative_changes": {
+        "text_changed": true,
+        "meaning_changed_by_numeric_category_rule": true
+      }
+    },
+    {
+      "image_id": "test_000_lowcontrast",
+      "clean_counterpart": "test_000",
+      "earliest_detectable_stage": "image statistics",
+      "important_image_level_changes": {
+        "mean_absolute_pixel_difference": 0.4076716442865802,
+        "rmse": 0.4088119047334854,
+        "ssim": 0.062071145032376054,
+        "mean_intensity_change": 0.40767172165215015,
+        "intensity_standard_deviation_change": -0.030402182135730982
+      },
+      "segmentation_dice_change": -0.9506718590855598,
+      "important_feature_changes": {
+        "n_objects_change": -7.0,
+        "foreground_fraction_change": 0.9765625,
+        "mean_area_change": 65343.125
+      },
+      "json_changes": {
+        "structured_json_changed": true,
+        "density_class_changed": false,
+        "quality_flag_changed": false
+      },
+      "narrative_changes": {
+        "text_changed": true,
+        "meaning_changed_by_numeric_category_rule": true
+      }
+    },
+    {
+      "image_id": "test_004_blur",
+      "clean_counterpart": "test_004",
+      "earliest_detectable_stage": "image statistics",
+      "important_image_level_changes": {
+        "mean_absolute_pixel_difference": 0.04351232331687527,
+        "rmse": 0.06166862206110529,
+        "ssim": 0.5672588556102006,
+        "mean_intensity_change": -0.002332262694835663,
+        "intensity_standard_deviation_change": -0.04291345924139023
+      },
+      "segmentation_dice_change": -0.1837945580482483,
+      "important_feature_changes": {
+        "n_objects_change": -18.0,
+        "foreground_fraction_change": 0.0971221923828125,
+        "mean_area_change": 547.6744432661717
+      },
+      "json_changes": {
+        "structured_json_changed": true,
+        "density_class_changed": true,
+        "quality_flag_changed": false
+      },
+      "narrative_changes": {
+        "text_changed": true,
+        "meaning_changed_by_numeric_category_rule": true
+      }
+    },
+    {
+      "image_id": "test_004_lowcontrast",
+      "clean_counterpart": "test_004",
+      "earliest_detectable_stage": "image statistics",
+      "important_image_level_changes": {
+        "mean_absolute_pixel_difference": 0.3651936270163816,
+        "rmse": 0.3763344837645536,
+        "ssim": 0.14075672766306996,
+        "mean_intensity_change": 0.3651936650276184,
+        "intensity_standard_deviation_change": -0.09085559099912643
+      },
+      "segmentation_dice_change": -0.6347723603248596,
+      "important_feature_changes": {
+        "n_objects_change": -40.0,
+        "foreground_fraction_change": 0.7834014892578125,
+        "mean_area_change": 65188.80487804878
+      },
+      "json_changes": {
+        "structured_json_changed": true,
+        "density_class_changed": true,
+        "quality_flag_changed": false
+      },
+      "narrative_changes": {
+        "text_changed": true,
+        "meaning_changed_by_numeric_category_rule": true
+      }
+    }
+  ]
+}

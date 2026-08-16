@@ -1,0 +1,11 @@
+image_id,n_objects,mean_area,density_class,quality_flag
+test_000,8,191.875,low,acceptable
+test_001,14,201.428571,low,acceptable
+test_002,25,229.68,low,acceptable
+test_003,19,204.894737,low,acceptable
+test_005,15,435.133333,low,acceptable
+test_006,8,198.875,low,acceptable
+test_007,23,206.217391,low,acceptable
+test_009,21,179.190476,low,acceptable
+test_010,33,400.878788,high,acceptable
+test_011,18,206.111111,low,acceptable

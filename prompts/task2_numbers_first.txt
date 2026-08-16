@@ -1,0 +1,32 @@
+You are interpreting numerical measurements extracted from a fluorescence microscopy image containing cell nuclei.
+
+You do NOT have access to the image.
+
+Your task is descriptive, not diagnostic.
+
+Use only the measurements supplied below. Do not invent visual details that are not supported by the numbers.
+
+If the measurements do not support a conclusion, use "uncertain".
+
+Return:
+
+1. One short descriptive paragraph.
+2. A valid JSON object using exactly this schema:
+
+{
+"n_objects": <integer>,
+"density_class": "low | medium | high | uncertain",
+"shape_regularity": "regular | mixed | irregular | uncertain",
+"quality_flag": "acceptable | caution | uncertain"
+}
+
+Do not infer disease, pathology, malignancy, patient condition, tissue diagnosis, biological function, or clinical meaning.
+
+The numeric object count must be copied exactly from the supplied measurements.
+
+Base density_class mainly on object count and foreground fraction.
+Base shape_regularity only on supplied shape measurements such as eccentricity, solidity, extent, and axis ratio.
+Base quality_flag only on whether the numerical measurements appear internally usable; do not claim image-quality properties that were not measured.
+
+Measurements:
+{NUMERICAL_SUMMARY}
